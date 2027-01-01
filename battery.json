@@ -1,28 +1,28 @@
 {
- "at": "2027-01-01T15:38:34Z",
- "start": "2027-01-01T15:00:11Z",
- "battery_pct": 33,
- "on_ac": false,
- "used_pct": 18,
- "ac_fraction": 0.0,
- "sampled_min": 37,
+ "at": "2027-01-01T19:00:26Z",
+ "start": "2027-01-01T18:03:25Z",
+ "battery_pct": 44,
+ "on_ac": true,
+ "used_pct": -13,
+ "ac_fraction": 1.0,
+ "sampled_min": 49,
  "partial": false,
  "items": [
   {
    "name": "Cloud file sync",
-   "share": 40
+   "share": 85
   },
   {
-   "name": "game.exe",
-   "share": 15
+   "name": "iCloud sync",
+   "share": 2
   },
   {
-   "name": "Logi Options+",
-   "share": 15
+   "name": "logd",
+   "share": 2
   },
   {
    "name": "Other",
-   "share": 30
+   "share": 11
   }
  ],
  "history": [
@@ -33,6 +33,10 @@
   {
    "at": "2027-01-01T15:38:34Z",
    "used": 18
+  },
+  {
+   "at": "2027-01-01T19:00:26Z",
+   "used": -13
   }
  ]
 }
