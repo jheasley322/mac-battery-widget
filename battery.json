@@ -1,28 +1,28 @@
 {
- "at": "2027-01-01T20:03:56Z",
- "start": "2027-01-01T19:00:26Z",
- "battery_pct": 60,
+ "at": "2027-01-01T21:00:26Z",
+ "start": "2027-01-01T20:03:56Z",
+ "battery_pct": 81,
  "on_ac": true,
- "used_pct": -16,
- "ac_fraction": 0.982,
- "sampled_min": 52,
+ "used_pct": -21,
+ "ac_fraction": 1.0,
+ "sampled_min": 55,
  "partial": false,
  "items": [
   {
    "name": "Cloud file sync",
-   "share": 77
+   "share": 39
   },
   {
-   "name": "spotlightknowledged",
-   "share": 4
+   "name": "Logi Options+",
+   "share": 17
   },
   {
-   "name": "corespotlightd",
-   "share": 4
+   "name": "gamemd.exe",
+   "share": 16
   },
   {
    "name": "Other",
-   "share": 15
+   "share": 28
   }
  ],
  "history": [
@@ -41,6 +41,10 @@
   {
    "at": "2027-01-01T20:03:56Z",
    "used": -16
+  },
+  {
+   "at": "2027-01-01T21:00:26Z",
+   "used": -21
   }
  ]
 }
