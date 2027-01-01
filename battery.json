@@ -1,28 +1,28 @@
 {
- "at": "2027-01-01T19:00:26Z",
- "start": "2027-01-01T18:03:25Z",
- "battery_pct": 44,
+ "at": "2027-01-01T20:03:56Z",
+ "start": "2027-01-01T19:00:26Z",
+ "battery_pct": 60,
  "on_ac": true,
- "used_pct": -13,
- "ac_fraction": 1.0,
- "sampled_min": 49,
+ "used_pct": -16,
+ "ac_fraction": 0.982,
+ "sampled_min": 52,
  "partial": false,
  "items": [
   {
    "name": "Cloud file sync",
-   "share": 85
+   "share": 77
   },
   {
-   "name": "iCloud sync",
-   "share": 2
+   "name": "spotlightknowledged",
+   "share": 4
   },
   {
-   "name": "logd",
-   "share": 2
+   "name": "corespotlightd",
+   "share": 4
   },
   {
    "name": "Other",
-   "share": 11
+   "share": 15
   }
  ],
  "history": [
@@ -37,6 +37,10 @@
   {
    "at": "2027-01-01T19:00:26Z",
    "used": -13
+  },
+  {
+   "at": "2027-01-01T20:03:56Z",
+   "used": -16
   }
  ]
 }
