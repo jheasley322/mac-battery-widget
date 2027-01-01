@@ -1,0 +1,40 @@
+# mac-battery-widget settings. Edit, then restart the agent:
+#   launchctl kickstart -k gui/$(id -u)/com.joe.battery.sampler
+
+sampling:
+  interval_seconds: 55      # each reading averages energy use over this long
+  top_processes: 40         # how many of the hungriest processes each reading keeps
+
+report:
+  window_minutes: 60        # how often a check is made
+  align_to_clock: true      # checks land on the hour (9:00, 10:00)
+  min_window_minutes: 10    # a shorter first window is folded into the next check
+  top_n: 3                  # apps listed before "Other"
+  sleep_gap_minutes: 10     # a pause this long (sleep, shutdown) ends the window early
+
+publish:
+  enabled: true
+  repo: jheasley322/mac-battery-widget   # must be public: the widget reads it without a token
+  branch: feed
+  path: battery.json
+  gh_path: /opt/homebrew/bin/gh
+  publish_on_start: true    # push a partial "so far" reading right after launch
+
+storage:
+  dir: state                # relative to the project folder; state.json and history.jsonl
+
+# Friendlier names for background processes. Entries that share a label are added together.
+aliases:
+  WindowServer: Display and graphics
+  kernel_task: macOS kernel
+  fileproviderd: Cloud file sync
+  cloudd: iCloud sync
+  bird: iCloud sync
+  mds: Spotlight indexing
+  mds_stores: Spotlight indexing
+  mdworker_shared: Spotlight indexing
+  backupd: Time Machine
+  com.apple.WebKit.WebContent: Safari web pages
+  com.apple.WebKit.GPU: Safari web pages
+  com.apple.WebKit.Networking: Safari web pages
+  logioptionsplus_agent: Logi Options+
