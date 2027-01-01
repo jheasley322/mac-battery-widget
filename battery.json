@@ -1,28 +1,28 @@
 {
- "at": "2027-01-01T22:00:21Z",
- "start": "2027-01-01T21:00:26Z",
- "battery_pct": 99,
+ "at": "2027-01-01T23:00:01Z",
+ "start": "2027-01-01T22:00:21Z",
+ "battery_pct": 100,
  "on_ac": true,
- "used_pct": -18,
+ "used_pct": -1,
  "ac_fraction": 1.0,
- "sampled_min": 50,
+ "sampled_min": 58,
  "partial": false,
  "items": [
   {
    "name": "Cloud file sync",
-   "share": 42
+   "share": 78
   },
   {
-   "name": "gamemd.exe",
-   "share": 20
+   "name": "corespotlightd",
+   "share": 4
   },
   {
-   "name": "Logi Options+",
-   "share": 15
+   "name": "ChatGPT",
+   "share": 2
   },
   {
    "name": "Other",
-   "share": 23
+   "share": 16
   }
  ],
  "history": [
@@ -49,6 +49,10 @@
   {
    "at": "2027-01-01T22:00:21Z",
    "used": -18
+  },
+  {
+   "at": "2027-01-01T23:00:01Z",
+   "used": -1
   }
  ]
 }
