@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T14:12:36Z",
+ "at": "2027-01-01T14:14:08Z",
  "start": "2027-01-01T14:11:40Z",
- "battery_pct": 76,
+ "battery_pct": 75,
  "on_ac": false,
- "used_pct": 0,
+ "used_pct": 1,
  "ac_fraction": 0.0,
- "sampled_min": 1,
+ "sampled_min": 2,
  "partial": true,
  "items": [
   {
    "name": "Cloud file sync",
-   "share": 47
+   "share": 49
   },
   {
    "name": "Logi Options+",
@@ -22,7 +22,8 @@
   },
   {
    "name": "Other",
-   "share": 26
+   "share": 24
   }
- ]
+ ],
+ "history": []
 }
