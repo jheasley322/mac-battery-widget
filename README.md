@@ -70,9 +70,11 @@ python3 -m unittest discover -s tests
     {"name": "Zoom", "share": 24},
     {"name": "Slack", "share": 11},
     {"name": "Other", "share": 27}
-  ]
+  ],
+  "history": [{"at": "2027-01-01T14:00:02Z", "used": 5}, {"at": "2027-01-01T15:00:04Z", "used": 7}]
 }
 ```
 
 `used_pct` is negative when the battery gained charge. `partial` is true for the
-"so far" reading pushed right after the agent starts.
+"so far" reading pushed right after the agent starts. `history` holds the last 12 checks,
+oldest first.

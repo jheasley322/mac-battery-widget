@@ -86,6 +86,9 @@ class LedgerTest(unittest.TestCase):
         self.assertEqual(feed["at"], "1970-01-01T01:00:01Z")
         self.assertEqual(feed["sampled_min"], 55)
         self.assertEqual(feed["items"][3], {"name": "Other", "share": 8})
+        self.assertEqual(feed["history"], [])
+        with_past = publish.build_feed(check, {"pct": 78, "on_ac": False}, history=[check])
+        self.assertEqual(with_past["history"], [{"at": "1970-01-01T01:00:01Z", "used": 7}])
         self.assertEqual(ledger.summarize(ledger.new_window(0, 50), 10, 50)["items"], [])
 
 

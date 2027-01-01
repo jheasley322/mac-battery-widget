@@ -9,8 +9,11 @@ def _iso(ms):
     return datetime.fromtimestamp(ms / 1000, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def build_feed(check, battery, partial=False):
-    """The JSON the widget reads. Keep keys stable: widget.js depends on them."""
+def build_feed(check, battery, partial=False, history=()):
+    """The JSON the widget reads. Keep keys stable: widget.js depends on them.
+
+    history: earlier checks, oldest first; the widget draws them as hourly bars.
+    """
     return {
         "at": _iso(check["end_ms"]),
         "start": _iso(check["start_ms"]),
@@ -21,6 +24,7 @@ def build_feed(check, battery, partial=False):
         "sampled_min": round(check["sampled_s"] / 60),
         "partial": bool(partial),
         "items": [{"name": item["name"][:40], "share": item["share"]} for item in check["items"]],
+        "history": [{"at": _iso(past["end_ms"]), "used": past["used_pct"]} for past in history],
     }
 
 

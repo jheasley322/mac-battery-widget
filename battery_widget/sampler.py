@@ -7,6 +7,9 @@ from . import ledger, probes, publish
 from .config import load_config, storage_dir
 
 
+HISTORY_SHOWN = 12  # hourly bars the widget has room for
+
+
 def log(message):
     print("%s  %s" % (time.strftime("%Y-%m-%d %H:%M:%S"), message), flush=True)
 
@@ -38,6 +41,14 @@ class Store:
         with open(self.folder / "history.jsonl", "a") as handle:
             handle.write(json.dumps(check) + "\n")
 
+    def recent_history(self, count):
+        """The last `count` checks, oldest first."""
+        try:
+            lines = (self.folder / "history.jsonl").read_text().splitlines()[-count:]
+            return [json.loads(line) for line in lines if line.strip()]
+        except (OSError, ValueError):
+            return []
+
 
 def close_window(state, store, cfg, end_ms, end_pct, battery, min_seconds=1):
     """Ends the window as a check when it holds readings, and queues it for publishing."""
@@ -46,8 +57,8 @@ def close_window(state, store, cfg, end_ms, end_pct, battery, min_seconds=1):
         return False
     check = ledger.summarize(win, end_ms, end_pct, cfg["report"]["top_n"])
     state["report"] = check
-    state["pending"] = publish.build_feed(check, battery)
     store.append_history(check)
+    state["pending"] = publish.build_feed(check, battery, history=store.recent_history(HISTORY_SHOWN))
     top = ", ".join("%s %s%%" % (item["name"], item["share"]) for item in check["items"])
     log("check: used %s%% (%s)" % (check["used_pct"], top))
     return True
@@ -95,7 +106,8 @@ def tick(state, store, cfg, first):
             state["window"] = ledger.new_window(now, battery["pct"])
         elif first and cfg["publish"]["publish_on_start"] and not state.get("pending"):
             so_far = ledger.summarize(state["window"], now, battery["pct"], report_cfg["top_n"])
-            state["pending"] = publish.build_feed(so_far, battery, partial=True)
+            state["pending"] = publish.build_feed(so_far, battery, partial=True,
+                                                  history=store.recent_history(HISTORY_SHOWN))
     state["last_ms"] = now
     state["last_pct"] = battery["pct"]
     flush(state, cfg)
