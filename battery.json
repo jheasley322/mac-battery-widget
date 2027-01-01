@@ -1,0 +1,28 @@
+{
+ "at": "2027-01-01T14:12:36Z",
+ "start": "2027-01-01T14:11:40Z",
+ "battery_pct": 76,
+ "on_ac": false,
+ "used_pct": 0,
+ "ac_fraction": 0.0,
+ "sampled_min": 1,
+ "partial": true,
+ "items": [
+  {
+   "name": "Cloud file sync",
+   "share": 47
+  },
+  {
+   "name": "Logi Options+",
+   "share": 14
+  },
+  {
+   "name": "iCloud sync",
+   "share": 13
+  },
+  {
+   "name": "Other",
+   "share": 26
+  }
+ ]
+}
