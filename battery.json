@@ -1,28 +1,28 @@
 {
- "at": "2027-01-02T03:00:46Z",
- "start": "2027-01-02T02:00:00Z",
+ "at": "2027-01-02T03:58:03Z",
+ "start": "2027-01-02T03:00:46Z",
  "battery_pct": 100,
- "on_ac": true,
+ "on_ac": false,
  "used_pct": 0,
- "ac_fraction": 1.0,
- "sampled_min": 46,
+ "ac_fraction": 0.9,
+ "sampled_min": 37,
  "partial": false,
  "items": [
   {
-   "name": "FPCKService",
-   "share": 33
+   "name": "C:\\windows\\system32\\winedevice.exe",
+   "share": 17
   },
   {
-   "name": "gamemd.exe",
+   "name": "corespotlightd",
    "share": 12
   },
   {
-   "name": "Logi Options+",
-   "share": 11
+   "name": "ChatGPT",
+   "share": 10
   },
   {
    "name": "Other",
-   "share": 44
+   "share": 61
   }
  ],
  "history": [
@@ -68,6 +68,10 @@
   },
   {
    "at": "2027-01-02T03:00:46Z",
+   "used": 0
+  },
+  {
+   "at": "2027-01-02T03:58:03Z",
    "used": 0
   }
  ]
