@@ -1,28 +1,28 @@
 {
- "at": "2027-01-02T01:00:35Z",
- "start": "2027-01-02T00:00:36Z",
+ "at": "2027-01-02T02:00:00Z",
+ "start": "2027-01-02T01:00:35Z",
  "battery_pct": 100,
  "on_ac": true,
  "used_pct": 0,
  "ac_fraction": 1.0,
- "sampled_min": 58,
+ "sampled_min": 57,
  "partial": false,
  "items": [
   {
-   "name": "C:\\Program Files (x86)\\Steam\\steamapps\\c",
-   "share": 22
+   "name": "gamemd.exe",
+   "share": 30
   },
   {
    "name": "Logi Options+",
-   "share": 18
+   "share": 25
   },
   {
    "name": "Display and graphics",
-   "share": 10
+   "share": 17
   },
   {
    "name": "Other",
-   "share": 50
+   "share": 28
   }
  ],
  "history": [
@@ -60,6 +60,10 @@
   },
   {
    "at": "2027-01-02T01:00:35Z",
+   "used": 0
+  },
+  {
+   "at": "2027-01-02T02:00:00Z",
    "used": 0
   }
  ]
