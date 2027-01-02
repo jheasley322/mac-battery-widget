@@ -1,28 +1,28 @@
 {
- "at": "2027-01-01T23:00:01Z",
- "start": "2027-01-01T22:00:21Z",
+ "at": "2027-01-02T00:00:36Z",
+ "start": "2027-01-01T23:00:01Z",
  "battery_pct": 100,
  "on_ac": true,
- "used_pct": -1,
+ "used_pct": 0,
  "ac_fraction": 1.0,
- "sampled_min": 58,
+ "sampled_min": 59,
  "partial": false,
  "items": [
   {
    "name": "Cloud file sync",
-   "share": 78
+   "share": 65
   },
   {
-   "name": "corespotlightd",
+   "name": "spotlightknowledged",
+   "share": 7
+  },
+  {
+   "name": "Logi Options+",
    "share": 4
   },
   {
-   "name": "ChatGPT",
-   "share": 2
-  },
-  {
    "name": "Other",
-   "share": 16
+   "share": 24
   }
  ],
  "history": [
@@ -53,6 +53,10 @@
   {
    "at": "2027-01-01T23:00:01Z",
    "used": -1
+  },
+  {
+   "at": "2027-01-02T00:00:36Z",
+   "used": 0
   }
  ]
 }
