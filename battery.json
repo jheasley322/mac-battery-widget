@@ -1,28 +1,28 @@
 {
- "at": "2027-01-02T02:00:00Z",
- "start": "2027-01-02T01:00:35Z",
+ "at": "2027-01-02T03:00:46Z",
+ "start": "2027-01-02T02:00:00Z",
  "battery_pct": 100,
  "on_ac": true,
  "used_pct": 0,
  "ac_fraction": 1.0,
- "sampled_min": 57,
+ "sampled_min": 46,
  "partial": false,
  "items": [
   {
+   "name": "FPCKService",
+   "share": 33
+  },
+  {
    "name": "gamemd.exe",
-   "share": 30
+   "share": 12
   },
   {
    "name": "Logi Options+",
-   "share": 25
-  },
-  {
-   "name": "Display and graphics",
-   "share": 17
+   "share": 11
   },
   {
    "name": "Other",
-   "share": 28
+   "share": 44
   }
  ],
  "history": [
@@ -64,6 +64,10 @@
   },
   {
    "at": "2027-01-02T02:00:00Z",
+   "used": 0
+  },
+  {
+   "at": "2027-01-02T03:00:46Z",
    "used": 0
   }
  ]
