@@ -1,28 +1,28 @@
 {
- "at": "2027-01-02T00:00:36Z",
- "start": "2027-01-01T23:00:01Z",
+ "at": "2027-01-02T01:00:35Z",
+ "start": "2027-01-02T00:00:36Z",
  "battery_pct": 100,
  "on_ac": true,
  "used_pct": 0,
  "ac_fraction": 1.0,
- "sampled_min": 59,
+ "sampled_min": 58,
  "partial": false,
  "items": [
   {
-   "name": "Cloud file sync",
-   "share": 65
-  },
-  {
-   "name": "spotlightknowledged",
-   "share": 7
+   "name": "C:\\Program Files (x86)\\Steam\\steamapps\\c",
+   "share": 22
   },
   {
    "name": "Logi Options+",
-   "share": 4
+   "share": 18
+  },
+  {
+   "name": "Display and graphics",
+   "share": 10
   },
   {
    "name": "Other",
-   "share": 24
+   "share": 50
   }
  ],
  "history": [
@@ -56,6 +56,10 @@
   },
   {
    "at": "2027-01-02T00:00:36Z",
+   "used": 0
+  },
+  {
+   "at": "2027-01-02T01:00:35Z",
    "used": 0
   }
  ]
